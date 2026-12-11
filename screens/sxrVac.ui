@@ -493,7 +493,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
       </property>
       <property name="geometry">
        <rect>
-        <x>-1880</x>
+        <x>0</x>
         <y>0</y>
         <width>3900</width>
         <height>610</height>
@@ -1161,10 +1161,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;RTDSK0:GCC:1&quot; , &quot;GPI&quot;: &quot;RTDSK0:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1183,10 +1183,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;IM1K0:XTES:GCC:1&quot; , &quot;GPI&quot;: &quot;IM1K0:XTES:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1205,10 +1205,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;SL1K0:POWER:GCC:1&quot; , &quot;GPI&quot;: &quot;SL1K0:POWER:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1227,10 +1227,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;TV2K0:GCC:1&quot; , &quot;GPI&quot;: &quot;TV2K0:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1249,10 +1249,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;TV2K0:GCC:2&quot; , &quot;GPI&quot;: &quot;TV2K0:GPI:2&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1271,10 +1271,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;PA1K0:GCC:1&quot; , &quot;GPI&quot;: &quot;PA1K0:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1293,10 +1293,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;TV3K0:GCC:1&quot; , &quot;GPI&quot;: &quot;TV3K0:GPI:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1553,7 +1553,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/sxrArrow.ui</string>
        </property>
       </widget>
@@ -1572,7 +1572,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/sxrArrow.ui</string>
        </property>
       </widget>
@@ -1871,7 +1871,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="scaledContents">
         <bool>false</bool>
        </property>
-       <property name="displayFormat" stdset="0">
+       <property name="displayFormat">
         <enum>PyDMLabel::Default</enum>
        </property>
       </widget>
@@ -1902,7 +1902,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="scaledContents">
         <bool>false</bool>
        </property>
-       <property name="displayFormat" stdset="0">
+       <property name="displayFormat">
         <enum>PyDMLabel::Default</enum>
        </property>
       </widget>
@@ -1988,7 +1988,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="rotation" stdset="0">
+       <property name="rotation">
         <double>225.000000000000000</double>
        </property>
       </widget>
@@ -2004,7 +2004,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="rotation" stdset="0">
+       <property name="rotation">
         <double>225.000000000000000</double>
        </property>
       </widget>
@@ -2020,7 +2020,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="rotation" stdset="0">
+       <property name="rotation">
         <double>225.000000000000000</double>
        </property>
       </widget>
@@ -2209,10 +2209,10 @@ FEE side</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://PLC:KFE:VAC:K0:SYSOVERRIDE</string>
        </property>
-       <property name="items" stdset="0">
+       <property name="items">
         <stringlist>
          <string>FALSE</string>
          <string>TRUE</string>
@@ -2244,12 +2244,12 @@ GMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/ioc/kfe/lcls-plc-kfe-gmd-vac/ui/GMD1bVacScreen.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/ioc/kfe/lcls-plc-kfe-gmd-vac/ui/GMD1bVacScreen.ui</string>
        </property>
       </widget>
@@ -2278,12 +2278,12 @@ Vacuum</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
        </property>
       </widget>
@@ -2312,12 +2312,12 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/ioc/kfe/lcls-plc-kfe-xgmd-vac/ui/XGMDVacScreen.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/ioc/kfe/lcls-plc-kfe-xgmd-vac/ui/XGMDVacScreen.ui</string>
        </property>
       </widget>
@@ -2340,12 +2340,12 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /cds/group/pcds/epics-dev/screens/pydm/rix_screens/vacuum_screens/rixFeeVac.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /cds/group/pcds/epics-dev/screens/pydm/rix_screens/vacuum_screens/rixFeeVac.ui</string>
        </property>
       </widget>
@@ -2368,57 +2368,57 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>true</bool>
        </property>
-       <property name="PyDMToolTip" stdset="0">
+       <property name="PyDMToolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string/>
        </property>
-       <property name="PyDMIcon" stdset="0">
+       <property name="PyDMIcon">
         <string/>
        </property>
-       <property name="showConfirmDialog" stdset="0">
+       <property name="showConfirmDialog">
         <bool>false</bool>
        </property>
-       <property name="runCommandsInFullShell" stdset="0">
+       <property name="runCommandsInFullShell">
         <bool>false</bool>
        </property>
-       <property name="confirmMessage" stdset="0">
+       <property name="confirmMessage">
         <string>Are you sure you want to proceed?</string>
        </property>
-       <property name="environmentVariables" stdset="0">
+       <property name="environmentVariables">
         <string/>
        </property>
-       <property name="showIcon" stdset="0">
+       <property name="showIcon">
         <bool>true</bool>
        </property>
-       <property name="allowMultipleExecutions" stdset="0">
+       <property name="allowMultipleExecutions">
         <bool>false</bool>
        </property>
-       <property name="titles" stdset="0">
+       <property name="titles">
         <stringlist/>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /cds/group/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/tmoFeeVac.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /cds/group/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/tmoFeeVac.ui</string>
        </property>
-       <property name="passwordProtected" stdset="0">
+       <property name="passwordProtected">
         <bool>false</bool>
        </property>
-       <property name="password" stdset="0">
+       <property name="password">
         <string/>
        </property>
-       <property name="protectedPassword" stdset="0">
+       <property name="protectedPassword">
         <string/>
        </property>
       </widget>
@@ -2523,12 +2523,12 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/screens/pydm/txi_screens/vacuum_screens/TXI_FEE.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/screens/pydm/txi_screens/vacuum_screens/TXI_FEE.ui</string>
        </property>
       </widget>
@@ -2551,12 +2551,12 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>firefox https://confluence.slac.stanford.edu/display/XBD/Training+Curriculum+Plan#TrainingCurriculumPlan-DetailedCurriculumSXR</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>firefox https://confluence.slac.stanford.edu/display/XBD/Training+Curriculum+Plan#TrainingCurriculumPlan-DetailedCurriculumSXR</string>
        </property>
       </widget>
@@ -2579,12 +2579,12 @@ XGMD</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/screens/pydm/txi_screens/vacuum_screens/TXI_FEE.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/screens/pydm/txi_screens/vacuum_screens/TXI_FEE.ui</string>
        </property>
       </widget>
@@ -2619,10 +2619,10 @@ XGMD</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GPI&quot;: &quot;MR1K1:BEND:GPI:1&quot; , &quot;GCC&quot;: &quot;MR1K1:BEND:GCC:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -2701,10 +2701,10 @@ XGMD</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GPI&quot;: &quot;MR1K3:TXI:GPI:1&quot; , &quot;GCC&quot;: &quot;MR1K3:TXI:GCC:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -2821,10 +2821,10 @@ XGMD</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GPI&quot;: &quot;MR2K3:TXI:GPI:1&quot; , &quot;GCC&quot;: &quot;MR2K3:TXI:GCC:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -2865,10 +2865,10 @@ XGMD</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;PIP1&quot;: &quot;SP1K1:MONO:PIP:1&quot; , &quot;PIP2&quot;: &quot;SP1K1:MONO:PIP:2&quot; , &quot;GPI&quot;: &quot;SP1K1:MONO:GPI:1&quot; , &quot;GCC&quot;: &quot;SP1K1:MONO:GCC:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -3008,10 +3008,10 @@ XGMD</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;PIP&quot;: &quot;MR1K4:SOMS:PIP:01&quot; , &quot;GPI&quot;: &quot;MR1K4:SOMS:GPI:1&quot; , &quot;GCC&quot;: &quot;MR1K4:SOMS:GCC:1&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -3106,12 +3106,12 @@ Vacuum</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
        </property>
       </widget>
@@ -3140,12 +3140,12 @@ Vacuum</string>
         <iconset theme="None">
          <normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</normaloff>../../../../../../../../../../../../../../../neh/home/adpai/.designer/backup</iconset>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
         </stringlist>
        </property>
-       <property name="command" stdset="0">
+       <property name="command">
         <string>pydm /reg/g/pcds/epics-dev/mghaly/screens/vacuumscreens/AT1K0-GAS.ui</string>
        </property>
       </widget>
@@ -3193,19 +3193,19 @@ Vacuum</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/screens/common/FEE_K4_Vac.ui</string>
        </property>
-       <property name="loadWhenShown" stdset="0">
+       <property name="loadWhenShown">
         <bool>true</bool>
        </property>
-       <property name="disconnectWhenHidden" stdset="0">
+       <property name="disconnectWhenHidden">
         <bool>true</bool>
        </property>
-       <property name="followSymlinks" stdset="0">
+       <property name="followSymlinks">
         <bool>false</bool>
        </property>
       </widget>
@@ -3254,10 +3254,10 @@ Vacuum</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://PLC:KFE:VAC:K0:SYSOVERRIDE</string>
        </property>
-       <property name="items" stdset="0">
+       <property name="items">
         <stringlist>
          <string>FALSE</string>
          <string>TRUE</string>
@@ -3304,10 +3304,10 @@ Vacuum</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;ST1K0:GCC:01&quot; , &quot;GPI&quot;: &quot;ST1K0:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -3390,6 +3390,25 @@ Vacuum</string>
        </property>
        <property name="alignment">
         <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_9">
+       <property name="geometry">
+        <rect>
+         <x>220</x>
+         <y>530</y>
+         <width>140</width>
+         <height>30</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>14</pointsize>
+         <underline>true</underline>
+        </font>
+       </property>
+       <property name="text">
+        <string>Do not use!</string>
        </property>
       </widget>
       <zorder>line_61</zorder>
@@ -3535,22 +3554,13 @@ Vacuum</string>
       <zorder>IonPump_33</zorder>
       <zorder>label_57</zorder>
       <zorder>PyDMEmbeddedDisplay_18</zorder>
+      <zorder>label_9</zorder>
      </widget>
     </widget>
    </item>
   </layout>
  </widget>
  <customwidgets>
-  <customwidget>
-   <class>PyDMLabel</class>
-   <extends>QLabel</extends>
-   <header>pydm.widgets.label</header>
-  </customwidget>
-  <customwidget>
-   <class>PyDMDrawingTriangle</class>
-   <extends>QWidget</extends>
-   <header>pydm.widgets.drawing</header>
-  </customwidget>
   <customwidget>
    <class>PyDMEmbeddedDisplay</class>
    <extends>QFrame</extends>
@@ -3567,29 +3577,34 @@ Vacuum</string>
    <header>pydm.widgets.shell_command</header>
   </customwidget>
   <customwidget>
+   <class>PyDMLabel</class>
+   <extends>QLabel</extends>
+   <header>pydm.widgets.label</header>
+  </customwidget>
+  <customwidget>
+   <class>PyDMDrawingTriangle</class>
+   <extends>QWidget</extends>
+   <header>pydm.widgets.drawing</header>
+  </customwidget>
+  <customwidget>
    <class>ColdCathodeGauge</class>
-   <extends>PCDSSymbolBase</extends>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.gauges</header>
   </customwidget>
   <customwidget>
-   <class>FastShutter</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.valves</header>
-  </customwidget>
-  <customwidget>
    <class>IonPump</class>
-   <extends>PCDSSymbolBase</extends>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.pumps</header>
   </customwidget>
   <customwidget>
-   <class>PneumaticValve</class>
-   <extends>PCDSSymbolBase</extends>
+   <class>FastShutter</class>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.valves</header>
   </customwidget>
   <customwidget>
-   <class>PCDSSymbolBase</class>
+   <class>PneumaticValve</class>
    <extends>QWidget</extends>
-   <header>pcdswidgets.vacuum.base</header>
+   <header>pcdswidgets.vacuum.valves</header>
   </customwidget>
  </customwidgets>
  <resources/>
