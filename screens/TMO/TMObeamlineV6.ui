@@ -10,7 +10,7 @@
     <x>0</x>
     <y>0</y>
     <width>3719</width>
-    <height>875</height>
+    <height>1073</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -786,7 +786,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
       </property>
       <property name="geometry">
        <rect>
-        <x>0</x>
+        <x>-813</x>
         <y>0</y>
         <width>4500</width>
         <height>928</height>
@@ -849,7 +849,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -858,10 +858,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -935,15 +935,15 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
         <string/>
        </property>
        <property name="checked">
+        <bool>true</bool>
+       </property>
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
-        <bool>false</bool>
-       </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:NEH:VAC:OVRDON</string>
        </property>
       </widget>
@@ -1170,7 +1170,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -1179,10 +1179,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -1221,7 +1221,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -1230,10 +1230,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -1329,7 +1329,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -1338,10 +1338,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -1415,10 +1415,10 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;PA1K4:IP1:GCC:01&quot; , &quot;GPI&quot;: &quot;PA1K4:IP1:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1434,7 +1434,7 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -1443,17 +1443,17 @@ FastShutter[error=&quot;Open Timeout&quot;] #icon {
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -1528,13 +1528,13 @@ PPM</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;MR2K4:KBO:GCC:01&quot; , &quot;GPI&quot;: &quot;MR2K4:KBO:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -1764,7 +1764,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -1773,10 +1773,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -2112,7 +2112,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -2121,17 +2121,17 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -2169,7 +2169,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -2178,10 +2178,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -2278,7 +2278,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -2287,10 +2287,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -2350,7 +2350,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -2359,10 +2359,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -2391,7 +2391,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -2400,10 +2400,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -2458,7 +2458,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -2467,10 +2467,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -2561,6 +2561,9 @@ PPM</string>
        </property>
        <property name="controlsLocation" stdset="0">
         <enum>PCDSSymbolBase::Hidden</enum>
+       </property>
+       <property name="channelsPrefix" stdset="0">
+        <string>ca://TMO:ROUGH1:VRC:00</string>
        </property>
        <property name="iconSize" stdset="0">
         <number>25</number>
@@ -2908,7 +2911,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -2917,10 +2920,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -2936,7 +2939,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -2945,10 +2948,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -3022,7 +3025,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -3031,10 +3034,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -3072,7 +3075,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -3081,10 +3084,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -3139,7 +3142,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -3148,17 +3151,17 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -3174,7 +3177,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -3183,10 +3186,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -3324,7 +3327,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -3333,10 +3336,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -3378,7 +3381,7 @@ PPM</string>
        <property name="alignment">
         <set>Qt::AlignCenter</set>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
       </widget>
@@ -3423,13 +3426,13 @@ PPM</string>
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;PA2K4:IP1:GCC:01&quot; , &quot;GPI&quot;: &quot;PA2K4:IP1:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -3477,13 +3480,13 @@ PPM</string>
        <property name="checked">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>false</bool>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:NEH:ALL:GCC:ENABLE</string>
        </property>
       </widget>
@@ -3515,13 +3518,13 @@ PPM</string>
        <property name="checked">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>false</bool>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:VRC:DIFPRESS:BYPASS</string>
        </property>
       </widget>
@@ -3643,8 +3646,8 @@ PPM</string>
         <rect>
          <x>780</x>
          <y>757</y>
-         <width>91</width>
-         <height>82</height>
+         <width>101</width>
+         <height>81</height>
         </rect>
        </property>
        <property name="toolTip">
@@ -3652,6 +3655,9 @@ PPM</string>
        </property>
        <property name="controlsLocation" stdset="0">
         <enum>PCDSSymbolBase::Hidden</enum>
+       </property>
+       <property name="channelsPrefix" stdset="0">
+        <string>ca://TMO:ROUGH2:VRC:00</string>
        </property>
        <property name="iconSize" stdset="0">
         <number>25</number>
@@ -3744,16 +3750,16 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>3.000000000000000</double>
        </property>
-       <property name="rotation" stdset="0">
+       <property name="rotation">
         <double>-15.000000000000000</double>
        </property>
-       <property name="startAngle" stdset="0">
+       <property name="startAngle">
         <double>270.000000000000000</double>
        </property>
-       <property name="spanAngle" stdset="0">
+       <property name="spanAngle">
         <double>180.000000000000000</double>
        </property>
       </widget>
@@ -3817,57 +3823,57 @@ PPM</string>
          <height>16</height>
         </size>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>true</bool>
        </property>
-       <property name="PyDMToolTip" stdset="0">
+       <property name="PyDMToolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string/>
        </property>
-       <property name="PyDMIcon" stdset="0">
+       <property name="PyDMIcon">
         <string/>
        </property>
-       <property name="showConfirmDialog" stdset="0">
+       <property name="showConfirmDialog">
         <bool>false</bool>
        </property>
-       <property name="runCommandsInFullShell" stdset="0">
+       <property name="runCommandsInFullShell">
         <bool>false</bool>
        </property>
-       <property name="confirmMessage" stdset="0">
+       <property name="confirmMessage">
         <string>Are you sure you want to proceed?</string>
        </property>
-       <property name="environmentVariables" stdset="0">
+       <property name="environmentVariables">
         <string/>
        </property>
-       <property name="showIcon" stdset="0">
+       <property name="showIcon">
         <bool>true</bool>
        </property>
-       <property name="redirectCommandOutput" stdset="0">
+       <property name="redirectCommandOutput">
         <bool>false</bool>
        </property>
-       <property name="allowMultipleExecutions" stdset="0">
+       <property name="allowMultipleExecutions">
         <bool>false</bool>
        </property>
-       <property name="titles" stdset="0">
+       <property name="titles">
         <stringlist/>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
-         <string>pydm /cds/group/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/lamp_mbes_Vac_V3.ui</string>
+         <string>pydm /reg/g/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/mbesVac.ui</string>
         </stringlist>
        </property>
-       <property name="passwordProtected" stdset="0">
+       <property name="passwordProtected">
         <bool>false</bool>
        </property>
-       <property name="password" stdset="0">
+       <property name="password">
         <string/>
        </property>
-       <property name="protectedPassword" stdset="0">
+       <property name="protectedPassword">
         <string/>
        </property>
       </widget>
@@ -3899,10 +3905,10 @@ PPM</string>
          <height>16</height>
         </size>
        </property>
-       <property name="redirectCommandOutput" stdset="0">
+       <property name="redirectCommandOutput">
         <bool>false</bool>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
          <string>pydm /cds/group/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/tmoFeeVac.ui</string>
         </stringlist>
@@ -4152,7 +4158,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -4161,10 +4167,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -4206,7 +4212,7 @@ PPM</string>
        <property name="alignment">
         <set>Qt::AlignCenter</set>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
       </widget>
@@ -4222,30 +4228,30 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:IP1:ENDSTATION:ETHERCAT_ERROR_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>PLC Connected</string>
         </stringlist>
@@ -4269,12 +4275,12 @@ PPM</string>
         <string/>
        </property>
        <property name="text">
-        <string>LAMP</string>
+        <string>MBES</string>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:IP1:PLC:NAME_RBV</string>
        </property>
-       <property name="displayFormat" stdset="0">
+       <property name="displayFormat">
         <enum>PyDMLabel::String</enum>
        </property>
       </widget>
@@ -4331,30 +4337,30 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:IP1:TURBOS:ALL_AT_SPD_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>85</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>All Turbos On</string>
         </stringlist>
@@ -4372,30 +4378,30 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:IP1:HV_SAFETY_ENABLE_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>HV Enable</string>
         </stringlist>
@@ -4413,30 +4419,30 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:FIM:HV_LOOP_ON_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>FIM HV Enable</string>
         </stringlist>
@@ -4454,7 +4460,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -4463,10 +4469,10 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -4482,7 +4488,7 @@ PPM</string>
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -4491,17 +4497,17 @@ PPM</string>
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>0</red>
          <green>255</green>
          <blue>255</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -4828,20 +4834,20 @@ detector</string>
         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600; text-decoration: underline;&quot;&gt;ROUGHING Valves Note:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;There is a vacuum tolerance metric built into the system to prevent backfilling. It is calculated via, rTolerance = 0.1, &lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;diffPressOk =  ABS(TMO:ROUGH1:GPI:02.Pressure - TMO:ROUGH1:GPI:03.Pressure &amp;gt; .1)&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;TMO:ROUGH1:VRC:01 is interlocked to:&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-(diffPressOk&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-or TMO:ROUGH1:VRC:02 being open)&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-AND IP1 on beamline&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;TMO:ROUGH1:VRC:02 is interlocked to:&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;- diffPressOk&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;- or TMO:ROUGH1:VRC:01 being open.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Noto Sans'; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;ROUGHING Valves Note:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;There is a vacuum tolerance metric built into the system to prevent backfilling. It is calculated via, rTolerance = 0.1, &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;diffPressOk =  ABS(TMO:ROUGH1:GPI:02.Pressure - TMO:ROUGH1:GPI:03.Pressure &amp;gt; .1)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;TMO:ROUGH1:VRC:01 is interlocked to:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-(diffPressOk&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-or TMO:ROUGH1:VRC:02 being open)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-AND IP1 on beamline&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;TMO:ROUGH1:VRC:02 is interlocked to:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;- diffPressOk&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;- or TMO:ROUGH1:VRC:01 being open.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
        </property>
       </widget>
       <widget class="PyDMDrawingRectangle" name="PyDMDrawingRectangle_29">
@@ -4856,7 +4862,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -4865,17 +4871,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>0</red>
          <green>255</green>
          <blue>255</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -4930,7 +4936,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -4939,17 +4945,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -5004,7 +5010,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -5013,10 +5019,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -5032,7 +5038,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -5041,10 +5047,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -5186,13 +5192,13 @@ p, li { white-space: pre-wrap; }
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;MR4K4:KBO:GCC:01&quot; , &quot;GPI&quot;: &quot;MR4K4:KBO:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -5323,7 +5329,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -5332,10 +5338,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -5351,30 +5357,30 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:FIM:HV_LOOP_ON_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>FIM HV Enable</string>
         </stringlist>
@@ -5565,7 +5571,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -5574,10 +5580,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -5677,58 +5683,61 @@ p, li { white-space: pre-wrap; }
          <height>16</height>
         </size>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>true</bool>
        </property>
-       <property name="PyDMToolTip" stdset="0">
+       <property name="PyDMToolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string/>
        </property>
-       <property name="PyDMIcon" stdset="0">
+       <property name="PyDMIcon">
         <string/>
        </property>
-       <property name="showConfirmDialog" stdset="0">
+       <property name="showConfirmDialog">
         <bool>false</bool>
        </property>
-       <property name="runCommandsInFullShell" stdset="0">
+       <property name="runCommandsInFullShell">
         <bool>false</bool>
        </property>
-       <property name="confirmMessage" stdset="0">
+       <property name="confirmMessage">
         <string>Are you sure you want to proceed?</string>
        </property>
-       <property name="environmentVariables" stdset="0">
+       <property name="environmentVariables">
         <string/>
        </property>
-       <property name="showIcon" stdset="0">
+       <property name="showIcon">
         <bool>true</bool>
        </property>
-       <property name="redirectCommandOutput" stdset="0">
+       <property name="redirectCommandOutput">
         <bool>false</bool>
        </property>
-       <property name="allowMultipleExecutions" stdset="0">
+       <property name="allowMultipleExecutions">
         <bool>false</bool>
        </property>
-       <property name="titles" stdset="0">
+       <property name="titles">
         <stringlist/>
        </property>
-       <property name="commands" stdset="0">
+       <property name="commands">
         <stringlist>
-         <string>pydm /reg/g/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/DREAM_ES.ui</string>
+         <string>pydm /reg/g/pcds/epics-dev/screens/pydm/vacuumscreens/screens/TMO/DREAM_ES_Second_V3.ui</string>
         </stringlist>
        </property>
-       <property name="passwordProtected" stdset="0">
+       <property name="passwordProtected">
         <bool>false</bool>
        </property>
-       <property name="password" stdset="0">
+       <property name="password">
         <string/>
        </property>
-       <property name="protectedPassword" stdset="0">
+       <property name="protectedPassword">
         <string/>
+       </property>
+       <property name="showCurrentlyRunningIndication">
+        <bool>false</bool>
        </property>
       </widget>
       <widget class="PyDMLabel" name="PA1K0_label_48">
@@ -5814,13 +5823,13 @@ p, li { white-space: pre-wrap; }
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;TM2K4:KBO:GCC:01&quot; , &quot;GPI&quot;: &quot;TM2K4:KBO:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -5959,7 +5968,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -5968,10 +5977,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -6109,7 +6118,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -6118,10 +6127,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -6137,7 +6146,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -6146,10 +6155,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>2.000000000000000</double>
        </property>
       </widget>
@@ -6204,7 +6213,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -6213,17 +6222,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -6239,7 +6248,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -6248,10 +6257,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -6306,7 +6315,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -6315,10 +6324,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -6373,7 +6382,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -6382,17 +6391,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -6409,20 +6418,20 @@ p, li { white-space: pre-wrap; }
         <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
 &lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
 p, li { white-space: pre-wrap; }
-&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:400; font-style:normal;&quot;&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-weight:600; text-decoration: underline;&quot;&gt;ROUGHING Valves Note:&lt;/span&gt;&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;There is a vacuum tolerance metric built into the system to prevent backfilling. It is calculated via, rTolerance = 0.1, &lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;diffPressOk =  ABS(TMO:ROUGH1:GPI:02.Pressure - TMO:ROUGH1:GPI:03.Pressure &amp;gt; .1)&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;TMO:ROUGH1:VRC:01 is interlocked to:&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-(diffPressOk&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-or TMO:ROUGH1:VRC:02 being open)&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;-AND IP1 on beamline&lt;/p&gt;
-&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;TMO:ROUGH1:VRC:02 is interlocked to:&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;- diffPressOk&lt;/p&gt;
-&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;- or TMO:ROUGH1:VRC:01 being open.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Noto Sans'; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;ROUGHING Valves Note:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;There is a vacuum tolerance metric built into the system to prevent backfilling. It is calculated via, rTolerance = 0.1, &lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;diffPressOk =  ABS(TMO:ROUGH1:GPI:02.Pressure - TMO:ROUGH1:GPI:03.Pressure &amp;gt; .1)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;TMO:ROUGH1:VRC:01 is interlocked to:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-(diffPressOk&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-or TMO:ROUGH1:VRC:02 being open)&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;-AND IP1 on beamline&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:9pt; font-weight:600; text-decoration: underline;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;TMO:ROUGH1:VRC:02 is interlocked to:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;- diffPressOk&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'Sans Serif'; font-size:9pt;&quot;&gt;- or TMO:ROUGH1:VRC:01 being open.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
        </property>
       </widget>
       <widget class="ColdCathodeGauge" name="ColdCathodeGauge_9">
@@ -6561,7 +6570,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TV1K4:VFS:01:FLT_COUNT_IG2_RBV</string>
        </property>
       </widget>
@@ -6577,7 +6586,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TV1K4:VFS:01:FLT_COUNT_IG1_RBV</string>
        </property>
       </widget>
@@ -6593,7 +6602,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TV1K4:VFS:01:FLT_COUNT_IG3_RBV</string>
        </property>
       </widget>
@@ -6675,7 +6684,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -6684,17 +6693,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>0</red>
          <green>0</green>
          <blue>255</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -6710,7 +6719,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="SolidPattern">
          <color alpha="255">
           <red>239</red>
@@ -6719,17 +6728,17 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::SolidLine</enum>
        </property>
-       <property name="penColor" stdset="0">
+       <property name="penColor">
         <color>
          <red>0</red>
          <green>0</green>
          <blue>255</blue>
         </color>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>4.000000000000000</double>
        </property>
       </widget>
@@ -6784,7 +6793,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:VFS_2OO3_MODE</string>
        </property>
       </widget>
@@ -6806,7 +6815,7 @@ p, li { white-space: pre-wrap; }
        <property name="text">
         <string>MODE_2OO3</string>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:VFS_2OO3_MODE_RBV</string>
        </property>
       </widget>
@@ -7297,49 +7306,49 @@ p, li { white-space: pre-wrap; }
        <property name="text">
         <string>RESET CNT.</string>
        </property>
-       <property name="alarmSensitiveContent" stdset="0">
+       <property name="alarmSensitiveContent">
         <bool>false</bool>
        </property>
-       <property name="alarmSensitiveBorder" stdset="0">
+       <property name="alarmSensitiveBorder">
         <bool>false</bool>
        </property>
-       <property name="PyDMToolTip" stdset="0">
+       <property name="PyDMToolTip">
         <string/>
        </property>
-       <property name="monitorDisp" stdset="0">
+       <property name="monitorDisp">
         <bool>false</bool>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:VFS_RESET_FAULT_COUNTER</string>
        </property>
-       <property name="PyDMIcon" stdset="0">
+       <property name="PyDMIcon">
         <string/>
        </property>
-       <property name="passwordProtected" stdset="0">
+       <property name="passwordProtected">
         <bool>false</bool>
        </property>
-       <property name="password" stdset="0">
+       <property name="password">
         <string/>
        </property>
-       <property name="protectedPassword" stdset="0">
+       <property name="protectedPassword">
         <string/>
        </property>
-       <property name="showConfirmDialog" stdset="0">
+       <property name="showConfirmDialog">
         <bool>false</bool>
        </property>
-       <property name="confirmMessage" stdset="0">
+       <property name="confirmMessage">
         <string>Are you sure you want to proceed?</string>
        </property>
-       <property name="pressValue" stdset="0">
+       <property name="pressValue">
         <string>1</string>
        </property>
-       <property name="releaseValue" stdset="0">
+       <property name="releaseValue">
         <string>None</string>
        </property>
-       <property name="relativeChange" stdset="0">
+       <property name="relativeChange">
         <bool>false</bool>
        </property>
-       <property name="writeWhenRelease" stdset="0">
+       <property name="writeWhenRelease">
         <bool>false</bool>
        </property>
       </widget>
@@ -7374,30 +7383,30 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:DREAM:TURBOS:ALL_AT_SPD_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>85</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>All Turbos On</string>
         </stringlist>
@@ -7415,30 +7424,30 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:DREAM:ENDSTATION:ETHERCAT_ERROR_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>PLC Connected</string>
         </stringlist>
@@ -7456,30 +7465,30 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:PLC:DREAM:VAC:HV_SAFETY_ENABLE_RBV</string>
        </property>
-       <property name="onColor" stdset="0">
+       <property name="onColor">
         <color>
          <red>0</red>
          <green>170</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="offColor" stdset="0">
+       <property name="offColor">
         <color>
          <red>255</red>
          <green>0</green>
          <blue>0</blue>
         </color>
        </property>
-       <property name="orientation" stdset="0">
+       <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
-       <property name="labelPosition" stdset="0">
-        <enum>QTabWidget::South</enum>
+       <property name="labelPosition">
+        <enum>PyDMByteIndicator::North</enum>
        </property>
-       <property name="labels" stdset="0">
+       <property name="labels">
         <stringlist>
          <string>HV Enable</string>
         </stringlist>
@@ -7506,10 +7515,10 @@ p, li { white-space: pre-wrap; }
        <property name="lineWidth">
         <number>2</number>
        </property>
-       <property name="channel" stdset="0">
+       <property name="channel">
         <string>ca://TMO:DREAM:MAIN:GAUGE:PRESS_RBV</string>
        </property>
-       <property name="displayFormat" stdset="0">
+       <property name="displayFormat">
         <enum>PyDMLabel::Exponential</enum>
        </property>
       </widget>
@@ -7564,7 +7573,7 @@ p, li { white-space: pre-wrap; }
        <property name="toolTip">
         <string/>
        </property>
-       <property name="brush" stdset="0">
+       <property name="brush">
         <brush brushstyle="NoBrush">
          <color alpha="255">
           <red>0</red>
@@ -7573,10 +7582,10 @@ p, li { white-space: pre-wrap; }
          </color>
         </brush>
        </property>
-       <property name="penStyle" stdset="0">
+       <property name="penStyle">
         <enum>Qt::DashLine</enum>
        </property>
-       <property name="penWidth" stdset="0">
+       <property name="penWidth">
         <double>1.000000000000000</double>
        </property>
       </widget>
@@ -7660,13 +7669,13 @@ p, li { white-space: pre-wrap; }
        <property name="lineWidth">
         <number>0</number>
        </property>
-       <property name="rules" stdset="0">
+       <property name="rules">
         <string>[]</string>
        </property>
-       <property name="macros" stdset="0">
+       <property name="macros">
         <string>{&quot;GCC&quot;: &quot;IM5K4:PPM:GCC:01&quot; , &quot;GPI&quot;: &quot;IM5K4:PPM:GPI:01&quot;}</string>
        </property>
-       <property name="filename" stdset="0">
+       <property name="filename">
         <string>vacuumscreens/templates/GCC_GPI.ui</string>
        </property>
       </widget>
@@ -7681,6 +7690,501 @@ p, li { white-space: pre-wrap; }
        </property>
        <property name="orientation">
         <enum>Qt::Vertical</enum>
+       </property>
+      </widget>
+      <widget class="PyDMLabel" name="PyDMLabel_7">
+       <property name="geometry">
+        <rect>
+         <x>790</x>
+         <y>700</y>
+         <width>71</width>
+         <height>21</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>RBK Only</string>
+       </property>
+      </widget>
+      <widget class="PyDMLabel" name="PyDMLabel_8">
+       <property name="geometry">
+        <rect>
+         <x>800</x>
+         <y>810</y>
+         <width>71</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>RBK Only</string>
+       </property>
+      </widget>
+      <widget class="PneumaticValve" name="PneumaticValve_10">
+       <property name="geometry">
+        <rect>
+         <x>820</x>
+         <y>840</y>
+         <width>180</width>
+         <height>82</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channelsPrefix" stdset="0">
+        <string>ca://TMO:ROUGH2:VRC:10</string>
+       </property>
+       <property name="expertOphydClass" stdset="0">
+        <string>pcdsdevices.valve.VGC</string>
+       </property>
+      </widget>
+      <widget class="Line" name="line_69">
+       <property name="geometry">
+        <rect>
+         <x>900</x>
+         <y>800</y>
+         <width>20</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="lineWidth">
+        <number>2</number>
+       </property>
+       <property name="orientation">
+        <enum>Qt::Vertical</enum>
+       </property>
+      </widget>
+      <widget class="PyDMDrawingLine" name="PyDMDrawingLine">
+       <property name="geometry">
+        <rect>
+         <x>710</x>
+         <y>800</y>
+         <width>61</width>
+         <height>100</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_9">
+       <property name="geometry">
+        <rect>
+         <x>610</x>
+         <y>830</y>
+         <width>111</width>
+         <height>31</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>IP1 gas cabinet</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_45">
+       <property name="geometry">
+        <rect>
+         <x>770</x>
+         <y>830</y>
+         <width>131</width>
+         <height>51</height>
+        </rect>
+       </property>
+       <property name="font">
+        <font>
+         <pointsize>11</pointsize>
+         <weight>50</weight>
+         <bold>false</bold>
+        </font>
+       </property>
+       <property name="lineWidth">
+        <number>0</number>
+       </property>
+       <property name="text">
+        <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:600; color:#0000ff;&quot;&gt;ROUGH2:VRC&lt;/span&gt;&lt;span style=&quot; font-weight:600;&quot;&gt;:10&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+       <property name="wordWrap">
+        <bool>true</bool>
+       </property>
+      </widget>
+      <widget class="PyDMShellCommand" name="PyDMShellCommand_4">
+       <property name="geometry">
+        <rect>
+         <x>290</x>
+         <y>710</y>
+         <width>131</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>Pump down SP</string>
+       </property>
+       <property name="alarmSensitiveContent">
+        <bool>false</bool>
+       </property>
+       <property name="alarmSensitiveBorder">
+        <bool>true</bool>
+       </property>
+       <property name="PyDMToolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string/>
+       </property>
+       <property name="PyDMIcon">
+        <string/>
+       </property>
+       <property name="showConfirmDialog">
+        <bool>false</bool>
+       </property>
+       <property name="runCommandsInFullShell">
+        <bool>false</bool>
+       </property>
+       <property name="confirmMessage">
+        <string>Are you sure you want to proceed?</string>
+       </property>
+       <property name="environmentVariables">
+        <string/>
+       </property>
+       <property name="showIcon">
+        <bool>true</bool>
+       </property>
+       <property name="stdout">
+        <enum>PyDMShellCommand::SHOW</enum>
+       </property>
+       <property name="stderr">
+        <enum>PyDMShellCommand::SHOW</enum>
+       </property>
+       <property name="allowMultipleExecutions">
+        <bool>false</bool>
+       </property>
+       <property name="titles">
+        <stringlist/>
+       </property>
+       <property name="commands">
+        <stringlist>
+         <string>/reg/g/pcds/epics-dev/tongju/scripts/test_script/vacuum_beamline_after_pumpdown_sp.sh</string>
+        </stringlist>
+       </property>
+       <property name="passwordProtected">
+        <bool>false</bool>
+       </property>
+       <property name="password">
+        <string/>
+       </property>
+       <property name="protectedPassword">
+        <string/>
+       </property>
+      </widget>
+      <widget class="PyDMShellCommand" name="PyDMShellCommand_5">
+       <property name="geometry">
+        <rect>
+         <x>460</x>
+         <y>710</y>
+         <width>131</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>Venting SP</string>
+       </property>
+       <property name="alarmSensitiveContent">
+        <bool>false</bool>
+       </property>
+       <property name="alarmSensitiveBorder">
+        <bool>true</bool>
+       </property>
+       <property name="PyDMToolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string/>
+       </property>
+       <property name="PyDMIcon">
+        <string/>
+       </property>
+       <property name="showConfirmDialog">
+        <bool>false</bool>
+       </property>
+       <property name="runCommandsInFullShell">
+        <bool>false</bool>
+       </property>
+       <property name="confirmMessage">
+        <string>Are you sure you want to proceed?</string>
+       </property>
+       <property name="environmentVariables">
+        <string/>
+       </property>
+       <property name="showIcon">
+        <bool>true</bool>
+       </property>
+       <property name="stdout">
+        <enum>PyDMShellCommand::SHOW</enum>
+       </property>
+       <property name="stderr">
+        <enum>PyDMShellCommand::SHOW</enum>
+       </property>
+       <property name="allowMultipleExecutions">
+        <bool>false</bool>
+       </property>
+       <property name="titles">
+        <stringlist/>
+       </property>
+       <property name="commands">
+        <stringlist>
+         <string>/reg/g/pcds/epics-dev/tongju/scripts/test_script/vacuum_beamline_before_venting_sp.sh</string>
+        </stringlist>
+       </property>
+       <property name="passwordProtected">
+        <bool>false</bool>
+       </property>
+       <property name="password">
+        <string/>
+       </property>
+       <property name="protectedPassword">
+        <string/>
+       </property>
+      </widget>
+      <widget class="PyDMByteIndicator" name="PyDMByteIndicator">
+       <property name="geometry">
+        <rect>
+         <x>370</x>
+         <y>740</y>
+         <width>21</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string>ca://TMO:PUMPDOWN:SYSTEM:STATUS:SUCCESS</string>
+       </property>
+       <property name="showLabels">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="PyDMByteIndicator" name="PyDMByteIndicator_6">
+       <property name="geometry">
+        <rect>
+         <x>370</x>
+         <y>760</y>
+         <width>21</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string>ca://TMO:PUMPDOWN:SYSTEM:STATUS:FAIL</string>
+       </property>
+       <property name="showLabels">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="PyDMByteIndicator" name="PyDMByteIndicator_7">
+       <property name="geometry">
+        <rect>
+         <x>520</x>
+         <y>740</y>
+         <width>21</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string>ca://TMO:VENT:SYSTEM:STATUS:SUCCESS</string>
+       </property>
+       <property name="showLabels">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="PyDMByteIndicator" name="PyDMByteIndicator_8">
+       <property name="geometry">
+        <rect>
+         <x>520</x>
+         <y>760</y>
+         <width>21</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string>ca://TMO:VENT:SYSTEM:STATUS:FAIL</string>
+       </property>
+       <property name="showLabels">
+        <bool>false</bool>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_46">
+       <property name="geometry">
+        <rect>
+         <x>310</x>
+         <y>740</y>
+         <width>57</width>
+         <height>15</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Success</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_47">
+       <property name="geometry">
+        <rect>
+         <x>310</x>
+         <y>760</y>
+         <width>57</width>
+         <height>15</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>   Fail</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_48">
+       <property name="geometry">
+        <rect>
+         <x>460</x>
+         <y>740</y>
+         <width>57</width>
+         <height>15</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>Success</string>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_49">
+       <property name="geometry">
+        <rect>
+         <x>460</x>
+         <y>760</y>
+         <width>57</width>
+         <height>15</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>   Fail</string>
+       </property>
+      </widget>
+      <widget class="PyDMShellCommand" name="PyDMShellCommand_6">
+       <property name="geometry">
+        <rect>
+         <x>50</x>
+         <y>660</y>
+         <width>181</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>Start Vacuum Watchdog</string>
+       </property>
+       <property name="commands">
+        <stringlist>
+         <string>/sdf/home/t/tmoopr/bin/start_vacuum_watchdog.sh</string>
+        </stringlist>
+       </property>
+      </widget>
+      <widget class="PyDMShellCommand" name="PyDMShellCommand_7">
+       <property name="geometry">
+        <rect>
+         <x>47</x>
+         <y>710</y>
+         <width>181</width>
+         <height>24</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="text">
+        <string>Stop Vacuum Watchdog</string>
+       </property>
+       <property name="commands">
+        <stringlist>
+         <string>/sdf/home/t/tmoopr/bin/stop_vacuum_watchdog.sh</string>
+        </stringlist>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_50">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>100</y>
+         <width>361</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="text">
+        <string>&lt;-- Check this box for IP1 pipe replace</string>
+       </property>
+      </widget>
+      <widget class="PyDMCheckbox" name="PyDMCheckbox_3">
+       <property name="geometry">
+        <rect>
+         <x>20</x>
+         <y>100</y>
+         <width>14</width>
+         <height>15</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="checked">
+        <bool>true</bool>
+       </property>
+       <property name="alarmSensitiveContent">
+        <bool>false</bool>
+       </property>
+       <property name="alarmSensitiveBorder">
+        <bool>false</bool>
+       </property>
+       <property name="channel">
+        <string>ca://Pipe:replace:IP1</string>
+       </property>
+      </widget>
+      <widget class="PyDMByteIndicator" name="PyDMByteIndicator_9">
+       <property name="geometry">
+        <rect>
+         <x>60</x>
+         <y>750</y>
+         <width>141</width>
+         <height>16</height>
+        </rect>
+       </property>
+       <property name="toolTip">
+        <string/>
+       </property>
+       <property name="channel">
+        <string>TMO:VACUUM:WATCHDOG:RUNNING</string>
+       </property>
+       <property name="labels">
+        <stringlist>
+         <string>Watchdog Running</string>
+        </stringlist>
        </property>
       </widget>
       <zorder>IM1K0_box_22</zorder>
@@ -7923,6 +8427,28 @@ p, li { white-space: pre-wrap; }
       <zorder>TV2K0_label_16</zorder>
       <zorder>TV2K0_label_17</zorder>
       <zorder>PyDMEmbeddedDisplay_13</zorder>
+      <zorder>PyDMLabel_7</zorder>
+      <zorder>PyDMLabel_8</zorder>
+      <zorder>PneumaticValve_10</zorder>
+      <zorder>line_69</zorder>
+      <zorder>PyDMDrawingLine</zorder>
+      <zorder>label_9</zorder>
+      <zorder>label_45</zorder>
+      <zorder>PyDMShellCommand_4</zorder>
+      <zorder>PyDMShellCommand_5</zorder>
+      <zorder>PyDMByteIndicator</zorder>
+      <zorder>PyDMByteIndicator_6</zorder>
+      <zorder>PyDMByteIndicator_7</zorder>
+      <zorder>PyDMByteIndicator_8</zorder>
+      <zorder>label_46</zorder>
+      <zorder>label_47</zorder>
+      <zorder>label_48</zorder>
+      <zorder>label_49</zorder>
+      <zorder>PyDMShellCommand_6</zorder>
+      <zorder>PyDMShellCommand_7</zorder>
+      <zorder>label_50</zorder>
+      <zorder>PyDMCheckbox_3</zorder>
+      <zorder>PyDMByteIndicator_9</zorder>
      </widget>
     </widget>
    </item>
@@ -7930,35 +8456,15 @@ p, li { white-space: pre-wrap; }
  </widget>
  <customwidgets>
   <customwidget>
-   <class>PyDMLabel</class>
-   <extends>QLabel</extends>
-   <header>pydm.widgets.label</header>
-  </customwidget>
-  <customwidget>
-   <class>PyDMByteIndicator</class>
-   <extends>QWidget</extends>
-   <header>pydm.widgets.byte</header>
+   <class>PyDMEmbeddedDisplay</class>
+   <extends>QFrame</extends>
+   <header>pydm.widgets.embedded_display</header>
+   <container>1</container>
   </customwidget>
   <customwidget>
    <class>PyDMCheckbox</class>
    <extends>QCheckBox</extends>
    <header>pydm.widgets.checkbox</header>
-  </customwidget>
-  <customwidget>
-   <class>PyDMDrawingArc</class>
-   <extends>QWidget</extends>
-   <header>pydm.widgets.drawing</header>
-  </customwidget>
-  <customwidget>
-   <class>PyDMDrawingRectangle</class>
-   <extends>QWidget</extends>
-   <header>pydm.widgets.drawing</header>
-  </customwidget>
-  <customwidget>
-   <class>PyDMEmbeddedDisplay</class>
-   <extends>QFrame</extends>
-   <header>pydm.widgets.embedded_display</header>
-   <container>1</container>
   </customwidget>
   <customwidget>
    <class>PyDMEnumComboBox</class>
@@ -7976,54 +8482,74 @@ p, li { white-space: pre-wrap; }
    <header>pydm.widgets.shell_command</header>
   </customwidget>
   <customwidget>
+   <class>PyDMByteIndicator</class>
+   <extends>QWidget</extends>
+   <header>pydm.widgets.byte</header>
+  </customwidget>
+  <customwidget>
+   <class>PyDMLabel</class>
+   <extends>QLabel</extends>
+   <header>pydm.widgets.label</header>
+  </customwidget>
+  <customwidget>
+   <class>PyDMDrawingArc</class>
+   <extends>QWidget</extends>
+   <header>pydm.widgets.drawing</header>
+  </customwidget>
+  <customwidget>
+   <class>PyDMDrawingLine</class>
+   <extends>QWidget</extends>
+   <header>pydm.widgets.drawing</header>
+  </customwidget>
+  <customwidget>
+   <class>PyDMDrawingRectangle</class>
+   <extends>QWidget</extends>
+   <header>pydm.widgets.drawing</header>
+  </customwidget>
+  <customwidget>
    <class>ColdCathodeGauge</class>
-   <extends>PCDSSymbolBase</extends>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.gauges</header>
   </customwidget>
   <customwidget>
-   <class>FastShutter</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.valves</header>
+   <class>RoughGauge</class>
+   <extends>QWidget</extends>
+   <header>pcdswidgets.vacuum.gauges</header>
+  </customwidget>
+  <customwidget>
+   <class>RGA</class>
+   <extends>QWidget</extends>
+   <header>pcdswidgets.vacuum.others</header>
   </customwidget>
   <customwidget>
    <class>IonPump</class>
-   <extends>PCDSSymbolBase</extends>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.pumps</header>
   </customwidget>
   <customwidget>
+   <class>ScrollPump</class>
+   <extends>QWidget</extends>
+   <header>pcdswidgets.vacuum.pumps</header>
+  </customwidget>
+  <customwidget>
+   <class>TurboPump</class>
+   <extends>QWidget</extends>
+   <header>pcdswidgets.vacuum.pumps</header>
+  </customwidget>
+  <customwidget>
+   <class>FastShutter</class>
+   <extends>QWidget</extends>
+   <header>pcdswidgets.vacuum.valves</header>
+  </customwidget>
+  <customwidget>
    <class>NeedleValve</class>
-   <extends>PCDSSymbolBase</extends>
+   <extends>QWidget</extends>
    <header>pcdswidgets.vacuum.valves</header>
   </customwidget>
   <customwidget>
    <class>PneumaticValve</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.valves</header>
-  </customwidget>
-  <customwidget>
-   <class>RGA</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.others</header>
-  </customwidget>
-  <customwidget>
-   <class>RoughGauge</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.gauges</header>
-  </customwidget>
-  <customwidget>
-   <class>ScrollPump</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.pumps</header>
-  </customwidget>
-  <customwidget>
-   <class>PCDSSymbolBase</class>
    <extends>QWidget</extends>
-   <header>pcdswidgets.vacuum.base</header>
-  </customwidget>
-  <customwidget>
-   <class>TurboPump</class>
-   <extends>PCDSSymbolBase</extends>
-   <header>pcdswidgets.vacuum.pumps</header>
+   <header>pcdswidgets.vacuum.valves</header>
   </customwidget>
  </customwidgets>
  <resources/>
